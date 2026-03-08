@@ -1,0 +1,69 @@
+Command: /home/hhlong/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/hhlong/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/hhlong/CLionProjects/untitled3/build/untitled3.elf /home/hhlong/CLionProjects/untitled3/build/bootloader/bootloader.elf -m '/home/hhlong/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/hhlong/esp/esp-idf/tools/idf.py'
+[0;33m--- esp-idf-monitor 1.9.0 on /dev/ttyUSB0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m--- 0x4008d1ac: [0;33mpanic_abort[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m477[0m
+[0m--- 0x4008d171: [0;33mesp_system_abort[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x40095655: [0;33m__assert_func[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/newlib/src/assert.c[0m[0m:[1;31m80[0m
+[0m--- 0x4008da0d: [0;33mxQueueGenericSendFromISR[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1180[0m
+[0m--- 0x4008529d: [0;33mll_cam_send_event[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/cam_hal.c[0m[0m:[1;31m252[0m
+[0m--- 0x40085391: [0;33mll_cam_vsync_isr[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/target/esp32/ll_cam.c[0m[0m:[1;31m221[0m
+[0m--- 0x40085ab2: [0;33mgpio_isr_loop[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m494[0m
+[0m--- 0x40085b42: [0;33mgpio_intr_service[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m516[0m
+[0m--- 0x40085861: [0;33m_xt_lowint1[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008e23e: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m514[0m
+[0m--- 0x400ea5de: [0;33mgpio_isr_handler_add[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m566[0m
+[0m--- 0x400e8f7a: [0;33mll_cam_set_pin[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/target/esp32/ll_cam.c[0m[0m:[1;31m362[0m
+[0m--- 0x400de816: [0;33mcam_init[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/cam_hal.c[0m[0m:[1;31m548[0m
+[0m--- 0x400ddfd3: [0;33mesp_camera_init[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/esp_camera.c[0m[0m:[1;31m303[0m
+[0m--- 0x400dcb11: [0;33mapp_main[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/main/untitled3.c[0m[0m:[1;31m238[0m
+[0m--- 0x40171c64: [0;33mmain_task[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4008dec5: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m--- 0x4008d1ac: [0;33mpanic_abort[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m477[0m
+[0m--- 0x4008d171: [0;33mesp_system_abort[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x40095655: [0;33m__assert_func[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/newlib/src/assert.c[0m[0m:[1;31m80[0m
+[0m--- 0x4008da0d: [0;33mxQueueGenericSendFromISR[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1180[0m
+[0m--- 0x4008529d: [0;33mll_cam_send_event[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/cam_hal.c[0m[0m:[1;31m252[0m
+[0m--- 0x40085391: [0;33mll_cam_vsync_isr[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/target/esp32/ll_cam.c[0m[0m:[1;31m221[0m
+[0m--- 0x40085ab2: [0;33mgpio_isr_loop[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m494[0m
+[0m--- 0x40085b42: [0;33mgpio_intr_service[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m516[0m
+[0m--- 0x40085861: [0;33m_xt_lowint1[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bfed: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008e23e: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m514[0m
+[0m--- 0x400ea5de: [0;33mgpio_isr_handler_add[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m566[0m
+[0m--- 0x400e8f7a: [0;33mll_cam_set_pin[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/target/esp32/ll_cam.c[0m[0m:[1;31m362[0m
+[0m--- 0x400de816: [0;33mcam_init[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/cam_hal.c[0m[0m:[1;31m548[0m
+[0m--- 0x400ddfd3: [0;33mesp_camera_init[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/esp_camera.c[0m[0m:[1;31m303[0m
+[0m--- 0x400dcb11: [0;33mapp_main[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/main/untitled3.c[0m[0m:[1;31m238[0m
+[0m--- 0x40171c64: [0;33mmain_task[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4008dec5: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m--- 0x4008d1ac: [0;33mpanic_abort[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m477[0m
+[0m--- 0x4008d171: [0;33mesp_system_abort[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x40095655: [0;33m__assert_func[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/newlib/src/assert.c[0m[0m:[1;31m80[0m
+[0m--- 0x4008da0d: [0;33mxQueueGenericSendFromISR[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1180[0m
+[0m--- 0x4008529d: [0;33mll_cam_send_event[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/cam_hal.c[0m[0m:[1;31m252[0m
+[0m--- 0x40085391: [0;33mll_cam_vsync_isr[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/target/esp32/ll_cam.c[0m[0m:[1;31m221[0m
+[0m--- 0x40085ab2: [0;33mgpio_isr_loop[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m494[0m
+[0m--- 0x40085b42: [0;33mgpio_intr_service[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m516[0m
+[0m--- 0x40085861: [0;33m_xt_lowint1[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000bff0: [0;33m_xtos_set_intlevel[0m[0m in [0;32mROM[0m
+[0m--- 0x4008e23e: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m560[0m
+[0m--- (inlined by) [0;33mvPortExitCritical[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m514[0m
+[0m--- 0x400ea5de: [0;33mgpio_isr_handler_add[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m566[0m
+[0m--- 0x400e8f7a: [0;33mll_cam_set_pin[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/target/esp32/ll_cam.c[0m[0m:[1;31m362[0m
+[0m--- 0x400de816: [0;33mcam_init[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/cam_hal.c[0m[0m:[1;31m548[0m
+[0m--- 0x400ddfd3: [0;33mesp_camera_init[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/managed_components/espressif__esp32-camera/driver/esp_camera.c[0m[0m:[1;31m303[0m
+[0m--- 0x400dcb11: [0;33mapp_main[0m[0m at [0;32m/home/hhlong/CLionProjects/untitled3/main/untitled3.c[0m[0m:[1;31m238[0m
+[0m--- 0x40171c64: [0;33mmain_task[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4008dec5: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/hhlong/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+E

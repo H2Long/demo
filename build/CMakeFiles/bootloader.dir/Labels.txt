@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/hhlong/CLionProjects/untitled3/build/CMakeFiles/bootloader
+/home/hhlong/CLionProjects/untitled3/build/CMakeFiles/bootloader.rule
+/home/hhlong/CLionProjects/untitled3/build/CMakeFiles/bootloader-complete.rule
+/home/hhlong/CLionProjects/untitled3/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/hhlong/CLionProjects/untitled3/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/hhlong/CLionProjects/untitled3/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/hhlong/CLionProjects/untitled3/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/hhlong/CLionProjects/untitled3/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/hhlong/CLionProjects/untitled3/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/hhlong/CLionProjects/untitled3/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

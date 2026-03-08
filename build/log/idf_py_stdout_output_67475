@@ -1,0 +1,1517 @@
+Command: /home/hhlong/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/hhlong/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/hhlong/CLionProjects/untitled3/build/untitled3.elf /home/hhlong/CLionProjects/untitled3/build/bootloader/bootloader.elf -m '/home/hhlong/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/hhlong/esp/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (148) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (156) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1379) cpu_start: Pro cpu start user code[0m
+[0;32mI (1379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1385) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1410) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1446) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc3870, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1731) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1731) wifi:enable tsf[0m
+[0;32mI (1731) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (1901) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1961) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2101) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2221) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2631) wifi:connected with 心肝小宝贝, aid = 3, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2681) wifi:security: WPA2-PSK, phy: bgn, rssi: -30[0m
+[0;32mI (2951) wifi:pm start, type: 1[0m
+
+[0;32mI (2971) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3051) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3081) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc3870, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1721) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1781) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1781) wifi:enable tsf[0m
+[0;32mI (1781) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (1981) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2051) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2171) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2301) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2751) wifi:connected with 心肝小宝贝, aid = 6, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2801) wifi:security: WPA2-PSK, phy: bgn, rssi: -28[0m
+[0;32mI (3101) wifi:pm start, type: 1[0m
+
+[0;32mI (3121) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3201) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3231) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc38f4, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1741) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1741) wifi:enable tsf[0m
+[0;32mI (1741) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (1971) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2041) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2181) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2341) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2821) wifi:connected with 心肝小宝贝, aid = 7, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2861) wifi:security: WPA2-PSK, phy: bgn, rssi: -28[0m
+[0;32mI (3161) wifi:pm start, type: 1[0m
+
+[0;32mI (3181) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3251) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3281) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc38f4, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1791) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1791) wifi:enable tsf[0m
+[0;32mI (1791) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (1991) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2061) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2211) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2371) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2931) wifi:connected with 心肝小宝贝, aid = 8, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2971) wifi:security: WPA2-PSK, phy: bgn, rssi: -27[0m
+[0;32mI (3291) wifi:pm start, type: 1[0m
+
+[0;32mI (3321) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3381) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3421) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc3870, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1731) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1731) wifi:enable tsf[0m
+[0;32mI (1731) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (1981) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2051) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2221) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2361) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2921) wifi:connected with 心肝小宝贝, aid = 9, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2991) wifi:security: WPA2-PSK, phy: bgn, rssi: -28[0m
+[0;32mI (3331) wifi:pm start, type: 1[0m
+
+[0;32mI (3351) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3411) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3451) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc3870, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1781) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1781) wifi:enable tsf[0m
+[0;32mI (1781) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (2021) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2101) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2251) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2381) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2951) wifi:connected with 心肝小宝贝, aid = 10, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (3011) wifi:security: WPA2-PSK, phy: bgn, rssi: -28[0m
+[0;32mI (3341) wifi:pm start, type: 1[0m
+
+[0;32mI (3371) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3451) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3481) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc38f4, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1731) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1731) wifi:enable tsf[0m
+[0;32mI (1731) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (1971) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2051) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2241) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2441) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3041) wifi:connected with 心肝小宝贝, aid = 1, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (3101) wifi:security: WPA2-PSK, phy: bgn, rssi: -28[0m
+[0;32mI (3401) wifi:pm start, type: 1[0m
+
+[0;32mI (3421) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3531) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3571) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc38f4, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1771) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1771) wifi:enable tsf[0m
+[0;32mI (1771) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (2021) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2111) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2271) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2421) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2981) wifi:connected with 心肝小宝贝, aid = 2, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (3041) wifi:security: WPA2-PSK, phy: bgn, rssi: -28[0m
+[0;32mI (3381) wifi:pm start, type: 1[0m
+
+[0;32mI (3401) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3451) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3491) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc3870, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1731) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1731) wifi:enable tsf[0m
+[0;32mI (1731) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (1961) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2031) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2211) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2351) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2921) wifi:connected with 心肝小宝贝, aid = 3, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2981) wifi:security: WPA2-PSK, phy: bgn, rssi: -27[0m
+[0;32mI (3351) wifi:pm start, type: 1[0m
+
+[0;32mI (3371) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3451) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3481) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc3870, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1781) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1781) wifi:enable tsf[0m
+[0;32mI (1781) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (2031) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2101) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2291) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2411) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2891) wifi:connected with 心肝小宝贝, aid = 6, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2951) wifi:security: WPA2-PSK, phy: bgn, rssi: -29[0m
+[0;32mI (3291) wifi:pm start, type: 1[0m
+
+[0;32mI (3321) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3421) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3431) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+
+assert failed: xQueueGenericSendFromISR queue.c:1180 (pxQueue)
+
+
+Backtrace: 0x4008cf40:0x3ffb1e80 0x4008cf05:0x3ffb1ea0 0x400953e9:0x3ffb1ec0 0x4008d7a1:0x3ffb1fe0 0x400850d1:0x3ffb2000 0x400851c5:0x3ffb2030 0x40085846:0x3ffb2060 0x400858d6:0x3ffb2090 0x400855f5:0x3ffb20c0 0x4000bfed:0x3ffbd980 0x4008dfd2:0x3ffbd990 0x400e91ca:0x3ffbd9b0 0x400e7b66:0x3ffbd9e0 0x400dd402:0x3ffbda40 0x400dcbbf:0x3ffbda70 0x400dc90d:0x3ffbdab0 0x401703f4:0x3ffbdb40 0x4008dc59:0x3ffbdb70
+
+
+
+
+ELF file SHA256: 8cdadab96
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (147) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (155) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1378) cpu_start: Pro cpu start user code[0m
+[0;32mI (1378) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1384) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1409) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1445) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc38f4, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1731) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1731) wifi:enable tsf[0m
+[0;32mI (1731) CAM_HTTP: wifi_init_sta finished.[0m
+[0;32mI (2001) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2081) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2221) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2351) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2881) wifi:connected with 心肝小宝贝, aid = 7, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (2911) wifi:security: WPA2-PSK, phy: bgn, rssi: -29[0m
+[0;32mI (3051) wifi:pm start, type: 1[0m
+
+[0;32mI (3061) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3111) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3151) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (3421) cam_hal: cam init ok[0m
+[0;32mI (3421) sccb-ng: pin_sda 26 pin_scl 27[0m
+[0;32mI (3421) sccb-ng: sccb_i2c_port=1[0m
+[0;32mI (3451) camera: Camera PID=0x3660 VER=0x00 MIDL=0x00 MIDH=0x00[0m
+[0;32mI (3451) camera: Detected OV3660 camera[0m
+[0;32mI (3451) camera: Detected camera at address=0x3c[0m
+[0;32mI (3761) cam_hal: PSRAM DMA mode disabled[0m
+[0;32mI (3761) cam_hal: buffer_size: 32768, half_buffer_size: 4096, node_buffer_size: 2048, node_cnt: 16, total_cnt: 3[0m
+[0;32mI (3761) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (3761) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (3771) cam_hal: cam config ok[0m
+[0;32mI (3791) ov3660: Calculated VCO: 200000000 Hz, PLLCLK: 200000000 Hz, SYSCLK: 50000000 Hz, PCLK: 10000000 Hz[0m
+[0;32mI (3811) CAM_HTTP: WebServer started! Visit http://<ESP32_IP>/stream[0m
+[0;32mI (3811) main_task: Returned from app_main()[0m
+cam_hal: NO-SOI - JPEG start marker missing
+cam_hal: NO-SOI - JPEG start marker missing
+[0;32mI (4441) esp_netif_handlers: sta ip: 192.168.203.254, mask: 255.255.255.0, gw: 192.168.203.87[0m
+[0;32mI (4441) CAM_HTTP: got ip:192.168.203.254[0m
+[0;32mI (4571) wifi:<ba-add>idx:0 (ifx:0, 3a:4f:74:d8:d8:f8), tid:0, ssn:2, winSize:64[0m
+[0;33mW (24321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (29321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (35321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (40321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (45321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (51321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (56321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (61321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (67321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (72321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (77321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (83321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (88321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (93321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (99321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (104321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (109321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (115321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (120321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (125321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (131321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (136321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (141321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (147321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (152321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (157321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (163321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (168321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (173321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (179321) httpd_txrx: httpd_sock_err: error in send : 11[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24680h (149120) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=000346a8 vaddr=3ffb0000 size=06bc0h ( 27584) load[0m
+[0;32mI (148) esp_image: segment 2: paddr=0003b270 vaddr=40080000 size=04da8h ( 19880) load[0m
+[0;32mI (156) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a25a4h (664996) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e25cc vaddr=40084da8 size=17d8ch ( 97676) load[0m
+[0;32mI (421) esp_image: segment 5: paddr=000fa360 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (436) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (448) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (448) esp_psram: Speed: 40MHz[0m
+[0;32mI (448) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (1370) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1378) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1379) cpu_start: Pro cpu start user code[0m
+[0;32mI (1379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1385) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1392) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1397) app_init: ELF file SHA256:  8cdadab96...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1410) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1418) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1424) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1429) heap_init: At 3FFBB840 len 000247C0 (145 KiB): DRAM[0m
+[0;32mI (1434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1440) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1446) heap_init: At 4009CB34 len 000034CC (13 KiB): IRAM[0m
+[0;32mI (1451) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1474) spi_flash: flash io: dio[0m
+[0;33mW (1477) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1531) CAM_HTTP: ESP_WIFI_MODE_STA[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc38f4, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1711) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1781) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1781) wifi:enable tsf[0m
+[0;32mI (1781) CAM_HTTP: wifi_init_sta finished.[0m
+[1;31mE (6761) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (6761) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (6761) task_wdt: Tasks currently running:[0m
+[1;31mE (6761) task_wdt: CPU 0: wifi[0m
+[1;31mE (6761) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (6761) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x40118B6F:0x3FFC35D0 0x40122462:0x3FFC35F0 0x4011CEAD:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (11771) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (11771) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (11771) task_wdt: Tasks currently running:[0m
+[1;31mE (11771) task_wdt: CPU 0: wifi[0m
+[1;31mE (11771) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (11771) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x4016A673:0x3FFC3710 0x40099B11:0x3FFC3740 0x40099D83:0x3FFC3770 0x4009A329:0x3FFC37B0 0x4009A3FE:0x3FFC37F0 0x400968E1:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (16781) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (16781) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (16781) task_wdt: Tasks currently running:[0m
+[1;31mE (16781) task_wdt: CPU 0: wifi[0m
+[1;31mE (16781) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (16781) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x4010BC43:0x3FFC3500 0x4010CBC9:0x3FFC3520 0x401209AA:0x3FFC3570 0x4012229A:0x3FFC35F0 0x4011CEAD:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (21791) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (21791) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (21791) task_wdt: Tasks currently running:[0m
+[1;31mE (21791) task_wdt: CPU 0: wifi[0m
+[1;31mE (21791) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (21791) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x4010C66E:0x3FFC3640 0x4011CDEE:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (26801) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (26801) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (26801) task_wdt: Tasks currently running:[0m
+[1;31mE (26801) task_wdt: CPU 0: wifi[0m
+[1;31mE (26801) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (26801) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x40121A5B:0x3FFC35F0 0x4011CEAD:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (31811) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (31811) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (31811) task_wdt: Tasks currently running:[0m
+[1;31mE (31811) task_wdt: CPU 0: wifi[0m
+[1;31mE (31811) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (31811) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x4010C68D:0x3FFC3640 0x4011CDEE:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (36811) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (36811) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (36811) task_wdt: Tasks currently running:[0m
+[1;31mE (36811) task_wdt: CPU 0: wifi[0m
+[1;31mE (36811) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (36811) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x4000BFED:0x3FFC36C0 0x4008DFD2:0x3FFC36D0 0x400876D6:0x3FFC36F0 0x40099CBE:0x3FFC3710 0x4016B40F:0x3FFC3750 0x40099DA9:0x3FFC3770 0x4009A329:0x3FFC37B0 0x4009A3FE:0x3FFC37F0 0x400968E1:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (41831) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (41831) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (41831) task_wdt: Tasks currently running:[0m
+[1;31mE (41831) task_wdt: CPU 0: wifi[0m
+[1;31mE (41831) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (41831) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x40099C30:0x3FFC3710 0x4016B40F:0x3FFC3750 0x40099DA9:0x3FFC3770 0x4009A329:0x3FFC37B0 0x4009A3FE:0x3FFC37F0 0x400968E1:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (46831) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (46831) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (46831) task_wdt: Tasks currently running:[0m
+[1;31mE (46831) task_wdt: CPU 0: wifi[0m
+[1;31mE (46831) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (46831) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x40167922:0x3FFC3560 0x4010BEE7:0x3FFC3580 0x401193A7:0x3FFC35C0 0x401224E7:0x3FFC35F0 0x4011CEAD:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (51841) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (51841) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (51841) task_wdt: Tasks currently running:[0m
+[1;31mE (51841) task_wdt: CPU 0: wifi[0m
+[1;31mE (51841) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (51841) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x40120F8C:0x3FFC3570 0x4012229A:0x3FFC35F0 0x4011CEAD:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+
+[1;31mE (56841) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (56841) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (56841) task_wdt: Tasks currently running:[0m
+[1;31mE (56841) task_wdt: CPU 0: wifi[0m
+[1;31mE (56841) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (56841) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400EAB82:0x3FFB2070 0x400EAF60:0x3FFB2090 0x400855F5:0x3FFB20C0 0x40167908:0x3FFC3560 0x4010BEE7:0x3FFC3580 0x401193A7:0x3FFC35C0 0x401224E7:0x3FFC35F0 0x4011CEAD:0x3FFC3680 0x4009506D:0x3FFC3790 0x400950C9:0x3FFC37F0 0x40099995:0x3FFC3810 0x4009685F:0x3FFC3830 0x4008DC59:0x3FFC3860
+

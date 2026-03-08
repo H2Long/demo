@@ -1,0 +1,12 @@
+Command: ninja flash
+CMake Error at /home/hhlong/esp/esp-idf/tools/cmake/build.cmake:330 (message):
+  Failed to resolve component 'wifi' required by component 'components':
+  unknown name.
+Call Stack (most recent call first):
+  /home/hhlong/esp/esp-idf/tools/cmake/build.cmake:373 (__build_resolve_and_add_req)
+  /home/hhlong/esp/esp-idf/tools/cmake/build.cmake:687 (__build_expand_requirements)
+  /home/hhlong/esp/esp-idf/tools/cmake/project.cmake:741 (idf_build_process)
+  CMakeLists.txt:6 (project)
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

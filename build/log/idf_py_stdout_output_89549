@@ -1,0 +1,1482 @@
+Command: /home/hhlong/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/hhlong/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/hhlong/CLionProjects/untitled3/build/untitled3.elf /home/hhlong/CLionProjects/untitled3/build/bootloader/bootloader.elf -m '/home/hhlong/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/hhlong/esp/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24900h (149760) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=00034928 vaddr=3ffb0000 size=06bb0h ( 27568) load[0m
+[0;32mI (148) esp_image: segment 2: paddr=0003b4e0 vaddr=40080000 size=04b38h ( 19256) load[0m
+[0;32mI (156) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a292ch (665900) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e2954 vaddr=40084b38 size=180fch ( 98556) load[0m
+[0;32mI (422) esp_image: segment 5: paddr=000faa58 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (447) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (449) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (449) esp_psram: Speed: 40MHz[0m
+[0;32mI (449) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (463) cpu_start: Multicore app[0m
+[0;32mI (1371) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1379) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (1379) cpu_start: Pro cpu start user code[0m
+[0;32mI (1379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (1381) app_init: Application information:[0m
+[0;32mI (1385) app_init: Project name:     untitled3[0m
+[0;32mI (1389) app_init: App version:      1[0m
+[0;32mI (1393) app_init: Compile time:     Mar  2 2026 19:27:01[0m
+[0;32mI (1398) app_init: ELF file SHA256:  635312bef...[0m
+[0;32mI (1402) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (1406) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1410) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (1414) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (1419) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1425) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (1430) heap_init: At 3FFBB830 len 000247D0 (145 KiB): DRAM[0m
+[0;32mI (1435) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (1441) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (1446) heap_init: At 4009CC34 len 000033CC (12 KiB): IRAM[0m
+[0;32mI (1452) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;33mW (1459) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (1471) spi_flash: detected chip: generic[0m
+[0;32mI (1475) spi_flash: flash io: dio[0m
+[0;33mW (1478) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (1491) main_task: Started on CPU0[0m
+[0;32mI (1501) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1501) main_task: Calling app_main()[0m
+[0;32mI (1541) wifi:wifi driver task: 3ffc3820, prio:23, stack:6656, core=0[0m
+[0;32mI (1551) wifi:wifi firmware version: 4df78f2[0m
+[0;32mI (1551) wifi:wifi certification version: v7.0[0m
+[0;32mI (1551) wifi:config NVS flash: enabled[0m
+[0;32mI (1551) wifi:config nano formatting: disabled[0m
+[0;32mI (1561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1561) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1561) wifi:Init management short buffer num: 32[0m
+[0;32mI (1571) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1571) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1581) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1581) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1591) wifi_init: rx ba win: 6[0m
+[0;32mI (1591) wifi_init: accept mbox: 6[0m
+[0;32mI (1591) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1591) wifi_init: udp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp mbox: 6[0m
+[0;32mI (1601) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1601) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1611) wifi_init: tcp mss: 1440[0m
+[0;32mI (1611) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1611) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1621) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (1701) wifi:mode : sta (88:57:21:c2:a0:9c)[0m
+[0;32mI (1701) wifi:enable tsf[0m
+[0;32mI (1711) ESP32-CAM: WiFi初始化完成，等待连接...[0m
+[0;32mI (1711) ESP32-CAM: 开始连接WiFi: 心肝小宝贝[0m
+[0;32mI (1721) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1721) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1731) wifi:state: auth -> init (0x1c0)[0m
+[0;32mI (1741) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[1;31mE (1741) ESP32-CAM: WiFi断开，原因码：202[0m
+[0;32mI (1741) ESP32-CAM: 重试连接WiFi... (1/15)[0m
+[1;31mE (4151) ESP32-CAM: WiFi断开，原因码：205[0m
+[0;32mI (4161) ESP32-CAM: 重试连接WiFi... (2/15)[0m
+[0;32mI (4161) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4161) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4181) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4191) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (4211) wifi:connected with 心肝小宝贝, aid = 2, channel 11, BW20, bssid = 3a:4f:74:d8:d8:f8[0m
+[0;32mI (4211) wifi:security: WPA2-PSK, phy: bgn, rssi: -27[0m
+[0;32mI (4221) wifi:pm start, type: 1[0m
+
+[0;32mI (4221) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (4291) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (4291) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4711) cam_hal: cam init ok[0m
+[0;32mI (4711) sccb-ng: pin_sda 26 pin_scl 27[0m
+[0;32mI (4711) sccb-ng: sccb_i2c_port=1[0m
+[0;32mI (4741) camera: Camera PID=0x3660 VER=0x00 MIDL=0x00 MIDH=0x00[0m
+[0;32mI (4741) camera: Detected OV3660 camera[0m
+[0;32mI (4741) camera: Detected camera at address=0x3c[0m
+[0;32mI (5051) cam_hal: PSRAM DMA mode disabled[0m
+[0;32mI (5051) cam_hal: buffer_size: 32768, half_buffer_size: 4096, node_buffer_size: 2048, node_cnt: 16, total_cnt: 0[0m
+[0;32mI (5051) cam_hal: Allocating 3840 Byte frame buffer in PSRAM[0m
+[0;32mI (5051) cam_hal: cam config ok[0m
+[0;32mI (5071) ov3660: Calculated VCO: 80000000 Hz, PLLCLK: 80000000 Hz, SYSCLK: 20000000 Hz, PCLK: 4000000 Hz[0m
+[0;32mI (5091) ESP32-CAM: 摄像头初始化成功（OV3660）[0m
+[0;32mI (5101) ESP32-CAM: HTTP服务器启动成功！访问：http://<ESP32_IP>/stream[0m
+[0;32mI (5101) main_task: Returned from app_main()[0m
+[0;32mI (5251) esp_netif_handlers: sta ip: 192.168.203.254, mask: 255.255.255.0, gw: 192.168.203.87[0m
+[0;32mI (5251) ESP32-CAM: WiFi连接成功！IP地址：192.168.203.254[0m
+cam_hal: FB-OVF
+[0;32mI (60201) wifi:<ba-add>idx:0 (ifx:0, 3a:4f:74:d8:d8:f8), tid:0, ssn:3, winSize:64[0m
+[1;31mE (60551) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[1;31mE (60551) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+cam_hal: FB-OVF
+[1;31mE (60951) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (60951) httpd_txrx: httpd_sock_err: error in send : 104[0m
+[0;33mW (60951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (60951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (61361) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (61361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (61361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (61361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (61771) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (61771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (61771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (61771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (62181) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (62181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (62181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (62181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (62591) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (62591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (62591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (62591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (63001) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (63001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (63001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (63001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (63411) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (63411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (63411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (63411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (63821) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (63821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (63821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (63821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (64231) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (64231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (64231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (64231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (64641) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (64641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (64641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (64641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (65051) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (65051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (65051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (65051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (65461) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (65461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (65461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (65461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (65871) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (65871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (65871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (65871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (66281) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (66281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (66281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (66281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (66691) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (66691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (66691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (66691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (67101) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (67101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (67101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (67101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (67511) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (67511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (67511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (67511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (67921) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (67921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (67921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (67921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (68331) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (68331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (68331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (68331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (68741) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (68741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (68741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (68741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (69151) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (69151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (69151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (69151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (69561) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (69561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (69561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (69561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (69971) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (69971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (69971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (69971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (70381) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (70381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (70381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (70381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (70791) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (70791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (70791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (70791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (71201) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (71201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (71201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (71201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (71611) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (71611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (71611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (71611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (72021) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (72021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (72021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (72021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (72431) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (72431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (72431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (72431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (72841) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (72841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (72841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (72841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (73251) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (73251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (73251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (73251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (73661) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (73661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (73661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (73661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (74071) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (74071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (74071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (74071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (74481) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (74481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (74481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (74481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (74891) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (74891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (74891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (74891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (75301) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (75301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (75301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (75301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (75711) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (75711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (75711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (75711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (76121) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (76121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (76121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (76121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (76531) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (76531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (76531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (76531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (76941) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (76941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (76941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (76941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (77351) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (77351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (77351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (77351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (77761) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (77761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (77761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (77761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (78171) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (78171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (78171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (78171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (78581) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (78581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (78581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (78581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (78991) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (78991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (78991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (78991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (79401) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (79401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (79401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (79401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (79811) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (79811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (79811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (79811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (80221) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (80221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (80221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (80221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (80631) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (80631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (80631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (80631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (81041) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (81041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (81041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (81041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (81451) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (81451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (81451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (81451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (81861) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (81861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (81861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (81861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (82271) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (82271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (82271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (82271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (82681) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (82681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (82681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (82681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (83091) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (83091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (83091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (83091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (83501) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (83501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (83501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (83501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (83911) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (83911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (83911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (83911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (84321) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (84321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (84321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (84321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (84731) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (84731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (84731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (84731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (85141) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (85141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (85141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (85141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (85551) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (85551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (85551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (85551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (85961) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (85961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (85961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (85961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (86371) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (86371) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (86371) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (86371) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (86781) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (86781) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (86781) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (86781) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (87191) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (87191) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (87191) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (87191) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (87601) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (87601) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (87601) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (87601) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (88011) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (88011) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (88011) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (88011) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (88421) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (88421) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (88421) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (88421) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (88831) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (88831) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (88831) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (88831) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (89241) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (89241) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (89241) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (89241) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (89651) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (89651) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (89651) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (89651) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (90061) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (90061) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (90061) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (90061) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (90471) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (90471) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (90471) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (90471) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (90881) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (90881) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (90881) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (90881) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (91291) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (91291) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (91291) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (91291) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (91701) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (91701) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (91701) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (91701) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (92111) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (92111) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (92111) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (92111) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (92521) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (92521) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (92521) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (92521) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (92931) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (92931) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (92931) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (92931) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (93341) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (93341) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (93341) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (93341) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (93751) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (93751) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (93751) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (93751) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (94161) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (94161) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94161) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94161) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (94571) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (94571) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94571) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94571) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (94981) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (94981) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94981) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94981) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (95391) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (95391) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95391) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95391) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (95801) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (95801) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95801) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95801) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (96211) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (96211) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96211) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96211) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (96621) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (96621) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96621) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96621) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (97031) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (97031) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97031) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97031) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (97441) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (97441) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97441) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97441) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (97851) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (97851) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97851) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97851) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (98261) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (98261) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98261) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98261) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (98671) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (98671) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98671) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98671) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (99081) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (99081) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99081) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99081) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (99491) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (99491) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99491) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99491) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (99901) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (99901) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99901) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99901) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (100311) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (100311) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100311) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100311) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (100721) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (100721) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100721) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100721) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (101131) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (101131) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101131) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101131) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (101541) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (101541) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101541) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101541) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (101951) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (101951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (102361) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (102361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (102771) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (102771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (103181) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (103181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (103591) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (103591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (104001) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (104001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (104411) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (104411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (104821) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (104821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (105231) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (105231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (105641) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (105641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (106051) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (106051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (106461) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (106461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (106871) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (106871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (107281) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (107281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (107691) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (107691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (108101) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (108101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (108511) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (108511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (108921) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (108921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (109331) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (109331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (109741) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (109741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (110151) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (110151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (110561) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (110561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (110971) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (110971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (111381) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (111381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (111791) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (111791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (112201) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (112201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (112611) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (112611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (113021) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (113021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (113431) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (113431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (113841) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (113841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (114251) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (114251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (114661) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (114661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (115071) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (115071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (115481) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (115481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (115891) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (115891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (116301) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (116301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (116711) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (116711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (117121) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (117121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (117531) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (117531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (117941) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (117941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (118351) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (118351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (118761) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (118761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (119171) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (119171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (119581) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (119581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (119991) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (119991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (120401) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (120401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (120811) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (120811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (121221) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (121221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (121631) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (121631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (122041) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (122041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (122451) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (122451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (122861) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (122861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (123271) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (123271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (123681) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (123681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (124091) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (124091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (124501) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (124501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (124911) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (124911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (125321) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (125321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (125321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (125321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (125731) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (125731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (125731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (125731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (126141) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (126141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (126141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (126141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (126551) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (126551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (126551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (126551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (126961) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (126961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (126961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (126961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (127371) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (127371) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (127371) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (127371) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (127781) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (127781) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (127781) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (127781) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (128191) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (128191) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (128191) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (128191) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (128601) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (128601) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (128601) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (128601) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (129011) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (129011) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (129011) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (129011) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (129421) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (129421) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (129421) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (129421) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (129831) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (129831) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (129831) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (129831) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (130241) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (130241) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (130241) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (130241) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (130651) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (130651) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (130651) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (130651) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (131061) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (131061) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (131061) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (131061) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (131471) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (131471) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (131471) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (131471) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (131881) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (131881) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (131881) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (131881) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (132291) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (132291) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (132291) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (132291) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (132701) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (132701) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (132701) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (132701) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (133111) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (133111) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (133111) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (133111) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (133521) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (133521) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (133521) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (133521) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (133931) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (133931) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (133931) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (133931) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (134341) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (134341) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (134341) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (134341) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (134751) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (134751) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (134751) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (134751) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (135161) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (135161) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (135161) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (135161) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (135571) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (135571) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (135571) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (135571) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (135981) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (135981) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (135981) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (135981) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (136391) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (136391) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (136391) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (136391) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (136801) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (136801) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (136801) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (136801) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (137211) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (137211) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (137211) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (137211) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (137621) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (137621) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (137621) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (137621) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (138031) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (138031) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (138031) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (138031) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (138441) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (138441) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (138441) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (138441) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (138851) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (138851) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (138851) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (138851) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (139261) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (139261) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (139261) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (139261) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (139671) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (139671) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (139671) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (139671) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (140081) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (140081) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (140081) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (140081) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (140491) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (140491) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (140491) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (140491) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (140901) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (140901) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (140901) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (140901) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (141311) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (141311) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (141311) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (141311) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (141721) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (141721) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (141721) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (141721) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (142131) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (142131) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (142131) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (142131) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (142541) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (142541) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (142541) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (142541) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (142951) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (142951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (142951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (142951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (143361) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (143361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (143361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (143361) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (143771) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (143771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (143771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (143771) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (144181) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (144181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (144181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (144181) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (144591) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (144591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (144591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (144591) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (145001) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (145001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (145001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (145001) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (145411) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (145411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (145411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (145411) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (145821) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (145821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (145821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (145821) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (146231) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (146231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (146231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (146231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (146641) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (146641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (146641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (146641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (147051) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (147051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (147051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (147051) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (147461) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (147461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (147461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (147461) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (147871) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (147871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (147871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (147871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (148281) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (148281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (148281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (148281) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (148691) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (148691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (148691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (148691) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (149101) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (149101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (149101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (149101) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (149511) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (149511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (149511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (149511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (149921) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (149921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (149921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (149921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (150331) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (150331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (150331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (150331) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+cam_hal: FB-OVF
+[1;31mE (150741) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (150741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (150741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (150741) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (151151) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (151151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (151151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (151151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (151561) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (151561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (151561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (151561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (151971) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (151971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (151971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (151971) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (152381) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (152381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (152381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (152381) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (152791) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (152791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (152791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (152791) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (153201) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (153201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (153201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (153201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (153611) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (153611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (153611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (153611) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (154021) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (154021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (154021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (154021) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (154431) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (154431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (154431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (154431) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (154841) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (154841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (154841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (154841) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (155251) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (155251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (155251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (155251) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (155661) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (155661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (155661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (155661) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (156071) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (156071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (156071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (156071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (156481) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (156481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (156481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (156481) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (156891) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (156891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (156891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (156891) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (157301) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (157301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (157301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (157301) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (157711) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (157711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (157711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (157711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (158121) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (158121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (158121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (158121) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (158531) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (158531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (158531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (158531) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (158941) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (158941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (158941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (158941) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (159351) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (159351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (159351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (159351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (159761) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (159761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (159761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (159761) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (160171) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (160171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (160171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (160171) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (160581) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (160581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (160581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (160581) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (160991) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (160991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (160991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (160991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (161401) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (161401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (161401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (161401) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (161811) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (161811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (161811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (161811) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (162221) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (162221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (162221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (162221) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (162631) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (162631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (162631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (162631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (163041) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (163041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (163041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (163041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (163451) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (163451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (163451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (163451) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (163861) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (163861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (163861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (163861) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (164271) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (164271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (164271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (164271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (164681) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (164681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (164681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (164681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (165091) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (165091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (165091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (165091) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (165501) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (165501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (165501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (165501) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (165911) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (165911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (165911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (165911) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (166321) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (166321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (166321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (166321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (166731) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (166731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (166731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (166731) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (167141) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (167141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (167141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (167141) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (167551) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (167551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (167551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (167551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+[1;31mE (167961) task_wdt: esp_task_wdt_reset(698): TWDT was never initialized[0m
+[0;33mW (167961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (167961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (167961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+cam_hal: FB-OVF
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  2 2026 16:42:05[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=24900h (149760) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=00034928 vaddr=3ffb0000 size=06bb0h ( 27568) load[0m
+[0;32mI (148) esp_image: segment 2: paddr=0003b4e0 vaddr=40080000 size=04b38h ( 19256) load[0m
+[0;32mI (156) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a292ch (665900) map[0m
+[0;32mI (383) esp_image: segment 4: paddr=000e2954 vaddr=40084b38 size=180fch ( 98556) load[0m
+[0;32mI (422) esp_image: segment 5: paddr=000faa58 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (437) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (437) boot: Disabling RNG early entropy source...[0m
+[0;32mI (447) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (449) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (449) esp_psram: Speed: 40MHz[0m
+[0;32mI (449) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (454) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (463) cpu_start: Multicore app[0m
